@@ -1,3 +1,19 @@
+# Versions used for the standalone descriptor tests:
 numpy==2.3.5
 pandas==2.2.3
 scipy==1.17.0
+
+# Additional dependencies for the supplied assessment/training scripts.
+# Their exact historical versions were not supplied.
+scikit-learn
+h5py
+matplotlib
+Pillow
+torch
+torchvision
+timm
+safetensors
+huggingface_hub
+
+# Install the study's compatible nnMIL checkout separately.
+# For GPU execution choose a matching PyTorch/CUDA environment before use.
