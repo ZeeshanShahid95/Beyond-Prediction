@@ -36,11 +36,8 @@ interactions use a contact radius of 25 pixels.
 
 ## Installation
 
-Python 3.10 or later is recommended.
+pip install -r requirements.txt
 
-```bash
-pip install numpy pandas scipy
-```
 
 ## Input Data
 
